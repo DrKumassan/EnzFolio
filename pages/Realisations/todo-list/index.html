@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Todo list interactive réalisée par Enzo Gauthier. Ajoutez, marquez et supprimez des tâches avec une interface accessible et responsive." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="../../../icons/favicon.svg" />
+  <title>Todo List | Projet Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="div1">
+    <nav class="NavBar">
+      <div class="redirect"><a href="../../../index.html">Enzo Gauthier</a></div>
+      <a class="redirect" href="../../competences.html">Compétences</a>
+      <a class="redirect" href="../../realisations.html">Réalisations</a>
+      <a class="redirect" href="../../contact.html">Contact</a>
+      <a class="redirect" href="../../cv.html">Mon CV</a>
+    </nav>
+  </div>
+  <main class="app-container">
+    <h1>Ma Todo List</h1>
+
+    <form id="todo-form" class="todo-form">
+      <label class="sr-only" for="todo-input">Nouvelle tâche</label>
+      <input type="text" id="todo-input" placeholder="Ajouter une tâche..." autocomplete="off" />
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <ul id="todo-list" class="todo-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

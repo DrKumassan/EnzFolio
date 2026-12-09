@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Page de contact du portfolio d'Enzo Gauthier. Envoyez un message pour discuter de projets web, collaborations et créations numériques." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Portfolio Enzo Gauthier" />
+    <meta property="og:title" content="Contact | Portfolio Enzo Gauthier" />
+    <meta property="og:description" content="Contactez Enzo Gauthier pour discuter de projets web, collaborations et opportunités." />
+    <meta property="og:image" content="../assets/enzo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../icons/favicon.svg" />
+    <link
+      rel="preload"
+      href="../fonts/bricolage-grotesque-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../fonts/bricolage-grotesque-latin-ext.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../styles/styles.css" />
+    <script src="../script/script.js" defer></script>
+    <title>Contact | Portfolio Enzo Gauthier</title>
+</head>
+<body>
+    <div class="div1">
+        <nav class="NavBar">
+          <div class="redirect"><a href="../index.html">Enzo Gauthier</a></div>
+          <a class="redirect" href="competences.html">Compétences</a>
+          <a class="redirect" href="realisations.html">Réalisations</a>
+          <a class="redirect" href="contact.html">Contact</a>
+          <a class="redirect" href="cv.html">Mon CV</a>
+        </nav>
+    </div>
+    <main class="page-wrapper centered-page">
+      <section class="page-intro">
+        <h1>Contact</h1>
+        <div class="typing-container small">
+          <span class="sr-only">Contactez-moi pour parler de votre projet</span>
+          <span id="typed-contact" data-words="Contactez-moi|Parlez-moi de votre projet|Discutons" aria-hidden="true"></span><span class="typing-cursor" aria-hidden="true">|</span>
+        </div>
+        <p>Envoyez-moi un message pour discuter de projets, de collaborations ou pour en savoir plus sur mon travail.</p>
+      </section>
+      <section class="contact-grid">
+        <div class="contact-card">
+          <h2>Mes coordonnées</h2>
+          <div class="contact-details">
+            <p><span>Email :</span> <a href="mailto:gauthier_enzo@icloud.com">gauthier_enzo@icloud.com</a></p>
+            <p><span>Téléphone :</span> <a href="tel:+33766578408">+33 7 66 57 84 08</a></p>
+            <p><span>Localisation :</span> France</p>
+          </div>
+        </div>
+        <div class="form-card">
+          <h2>Me laisser un message</h2>
+          <!-- Remplacer data-endpoint par votre URL Formspree (ex: https://formspree.io/f/xxxxxxxx) pour l'envoi direct sans client mail -->
+          <form class="contact-form" id="contact-form" data-endpoint="" method="POST">
+            <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="field-group">
+              <label for="name">Nom</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            </div>
+            <div class="field-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Votre email" required />
+            </div>
+            <div class="field-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Votre message" required></textarea>
+            </div>
+            <button class="button" type="submit">Envoyer</button>
+            <p id="contact-status" class="note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand"><strong>Enzo Gauthier</strong> · Étudiant BUT MMI (IUT de Dijon)</p>
+        <nav class="footer-links" aria-label="Navigation pied de page">
+          <a href="competences.html">Compétences</a>
+          <a href="realisations.html">Réalisations</a>
+          <a href="cv.html">Mon CV</a>
+          <a href="contact.html">Contact</a>
+          <a href="mailto:gauthier_enzo@icloud.com">gauthier_enzo@icloud.com</a>
+        </nav>
+      </div>
+    </footer>
+</body>
+</html>

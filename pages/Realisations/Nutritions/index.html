@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Journal de nutrition interactif pour suivre calories, glucides et protéines d'aliments. Projet web accessible développé par Enzo Gauthier." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="../../../icons/favicon.svg" />
+  <title>Journal de Nutrition | Projet Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="div1">
+    <nav class="NavBar">
+      <div class="redirect"><a href="../../../index.html">Enzo Gauthier</a></div>
+      <a class="redirect" href="../../competences.html">Compétences</a>
+      <a class="redirect" href="../../realisations.html">Réalisations</a>
+      <a class="redirect" href="../../contact.html">Contact</a>
+      <a class="redirect" href="../../cv.html">Mon CV</a>
+    </nav>
+  </div>
+  <main class="container">
+    <h1>Journal de Nutrition</h1>
+    <section class="card">
+      <h2>Ajouter un aliment</h2>
+      <form id="food-form">
+        <div class="field-group">
+          <label for="food-name">Nom de l'aliment</label>
+          <input type="text" id="food-name" required />
+        </div>
+        <div class="field-group">
+          <label for="food-calories">Calories</label>
+          <input type="number" id="food-calories" min="0" step="any" value="0" required />
+        </div>
+        <div class="field-group">
+          <label for="food-carbs">Glucides (g)</label>
+          <input type="number" id="food-carbs" min="0" step="any" value="0" required />
+        </div>
+        <div class="field-group">
+          <label for="food-protein">Protéines (g)</label>
+          <input type="number" id="food-protein" min="0" step="any" value="0" required />
+        </div>
+        <button type="submit">Ajouter à la liste</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Aliments de base</h2>
+      <div class="presets" id="presets">
+        <button type="button" data-name="Pomme 🍎" data-calories="52" data-carbs="14" data-protein="0.3">Pomme 🍎</button>
+        <button type="button" data-name="Banane 🍌" data-calories="89" data-carbs="23" data-protein="1.1">Banane 🍌</button>
+        <button type="button" data-name="Orange 🍊" data-calories="47" data-carbs="12" data-protein="0.9">Orange 🍊</button>
+        <button type="button" data-name="Fraise 🍓" data-calories="33" data-carbs="8" data-protein="0.7">Fraise 🍓</button>
+        <button type="button" data-name="Raisin 🍇" data-calories="69" data-carbs="18" data-protein="0.7">Raisin 🍇</button>
+        <button type="button" data-name="Kiwi 🥝" data-calories="61" data-carbs="15" data-protein="1.1">Kiwi 🥝</button>
+        <button type="button" data-name="Ananas 🍍" data-calories="50" data-carbs="13" data-protein="0.5">Ananas 🍍</button>
+        <button type="button" data-name="Poire 🍐" data-calories="57" data-carbs="15" data-protein="0.4">Poire 🍐</button>
+        <button type="button" data-name="Mangue 🥭" data-calories="60" data-carbs="15" data-protein="0.8">Mangue 🥭</button>
+        <button type="button" data-name="Cerise 🍒" data-calories="50" data-carbs="12" data-protein="1">Cerise 🍒</button>
+        <button type="button" data-name="Pastèque 🍉" data-calories="30" data-carbs="8" data-protein="0.6">Pastèque 🍉</button>
+        <button type="button" data-name="Avocat 🥑" data-calories="160" data-carbs="9" data-protein="2">Avocat 🥑</button>
+        <button type="button" data-name="Poulet 🍗" data-calories="165" data-carbs="0" data-protein="31">Poulet 🍗</button>
+        <button type="button" data-name="Steak 🥩" data-calories="250" data-carbs="0" data-protein="26">Steak 🥩</button>
+        <button type="button" data-name="Bœuf 🐄" data-calories="250" data-carbs="0" data-protein="26">Bœuf 🐄</button>
+        <button type="button" data-name="Porc 🐖" data-calories="242" data-carbs="0" data-protein="27">Porc 🐖</button>
+        <button type="button" data-name="Dinde 🦃" data-calories="189" data-carbs="0" data-protein="29">Dinde 🦃</button>
+        <button type="button" data-name="Saumon 🐟" data-calories="208" data-carbs="0" data-protein="20">Saumon 🐟</button>
+        <button type="button" data-name="Agneau 🍖" data-calories="294" data-carbs="0" data-protein="25">Agneau 🍖</button>
+        <button type="button" data-name="Jambon 🍖" data-calories="145" data-carbs="1.5" data-protein="21">Jambon 🍖</button>
+        <button type="button" data-name="Bacon 🥓" data-calories="541" data-carbs="0" data-protein="37">Bacon 🥓</button>
+        <button type="button" data-name="Crevettes 🍤" data-calories="99" data-carbs="0" data-protein="24">Crevettes 🍤</button>
+        <button type="button" data-name="Poisson blanc 🐟" data-calories="120" data-carbs="0" data-protein="20">Poisson blanc 🐟</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Liste de mes aliments</h2>
+      <table id="food-table">
+        <thead>
+          <tr>
+            <th>Aliment</th>
+            <th>Calories</th>
+            <th>Glucides</th>
+            <th>Protéines</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div class="totals">
+        <div>Total calories : <span id="total-calories">0</span></div>
+        <div>Total glucides : <span id="total-carbs">0</span> g</div>
+        <div>Total protéines : <span id="total-protein">0</span> g</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Enregistrer un repas</h2>
+      <div class="field-group">
+        <label for="meal-name">Nom du repas</label>
+        <input type="text" id="meal-name" placeholder="Petit-déjeuner, Déjeuner ..." />
+      </div>
+      <button id="save-meal" type="button">Enregistrer le repas</button>
+      <div id="message" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="card" id="saved-meals-card">
+      <h2>Repas enregistrés</h2>
+      <ul id="meals-list"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
