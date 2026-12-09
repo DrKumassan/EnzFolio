@@ -829,16 +829,18 @@ h1 {
 .cv-frame {
   flex: 1 1 auto;
   width: 100%;
-  min-height: 55vh;
-  max-height: 65vh;
+  min-height: 72svh;
   border: none;
   border-radius: 20px;
   background: #f8f8f8;
 }
 
 .cv-download {
-  margin-top: 1.25rem;
-  text-align: left;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 /* --- Responsive & Reduced Motion --- */
@@ -863,7 +865,7 @@ h1 {
   }
 
   .cv-download {
-    text-align: center;
+    justify-content: center;
   }
 
   .contact-grid {
@@ -886,6 +888,19 @@ h1 {
 }
 
 @media (max-width: 640px) {
+  .cv-download {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cv-download .button {
+    width: 100%;
+  }
+
+  .cv-frame {
+    min-height: 72svh;
+  }
+
   .carousel-module {
     padding: 1rem;
   }
